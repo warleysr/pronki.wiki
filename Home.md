@@ -1,1 +1,1 @@
-Welcome to the pronki wiki!
+In this wiki you will find information about how to configure and use PronKi features. Check the pages for more detailed instructions and open an issue if something isn't clear.
