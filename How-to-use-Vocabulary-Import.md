@@ -15,7 +15,7 @@ Example:
 ### Importing
 1. Go to **Settings** and then click **Configure OpenCV**.
 2. Click on the rectangle with camera icon and select a picture with words that you highlighted.
-3. Adjust the **Lower limit** and **Upper limit** to encompass in this range the color of the marker that you used. It will happen when on you can only see the words that you marked and everything else on the image is black. Example:
+3. Adjust the **Lower limit** and **Upper limit** to encompass in this range the color of the marker that you used. It will happen when you can only see the words that you marked and everything else on the image is black. Example:
 
 <img src="https://github.com/user-attachments/assets/c60906c1-8edb-40e8-97cc-8542ac704b04" width=600>
 
