@@ -6,3 +6,5 @@ To be able to use the pronunciation assessment feature you need to get an API ke
 1. After that you will find you API key, copy it and go to PronKi settings.
 1. Click **Configure Microsoft Azure API** and paste it there, also select the same region and the language that you will practice.
 1. The boring part is done, now you can navigate to **Flashcards** tab, select a deck and hold the mic button to start your assessment. Don't forget to give permission to record audio.
+
+This video may help (in Portuguese): https://youtu.be/2edSblk5uu0?si=wUqm8u1u3GiiuQ8r&t=61
